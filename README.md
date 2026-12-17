@@ -1,5 +1,7 @@
 # Prescripto
 
+See the [project structure and booking flow](STRUCTURE.md).
+
 React JSX, Spring Boot 3 and MySQL. Patients book appointments, doctors manage schedules and visits, and administrators verify doctors. Fees are in INR and schedules use India time.
 
 ## Run locally
@@ -47,4 +49,4 @@ To change an online appointment, cancel and book again. Paid cancellations, extr
 
 Run `node --test frontend/test/checkout.test.mjs` and `npm run build --prefix frontend`. For the backend run `mvn -f backend/pom.xml package` with Java 21. The gateway tests use simulated responses.
 
-To include the seven MySQL integration tests, create a **disposable** local schema named prescripto_payment_test and use test-only database and application credentials. Set PAYMENT_TEST_DB_URL to `jdbc:mysql://127.0.0.1:3306/prescripto_payment_test` (adjust port as needed) before running Maven. These tests write fixtures and skip without the dedicated URL. They use a mock gateway and require no Razorpay account.
+To include the nine MySQL integration tests, create a **disposable** local schema named prescripto_payment_test and use test-only database and application credentials. Set PAYMENT_TEST_DB_URL to `jdbc:mysql://127.0.0.1:3306/prescripto_payment_test` (adjust port as needed) before running Maven. These tests write fixtures and skip without the dedicated URL. They use a mock gateway and require no Razorpay account.

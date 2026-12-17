@@ -1,9 +1,9 @@
 package app.security;
 
-import static app.shared.Validation.*;
+import static app.util.Validation.*;
 
+import app.repository.AuthRepository;
 import java.util.Arrays;
-import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.stereotype.Component;
@@ -11,10 +11,10 @@ import org.springframework.stereotype.Component;
 @Component
 public class CurrentUser {
 
-  private final JdbcTemplate db;
+  private final AuthRepository repository;
 
-  public CurrentUser(JdbcTemplate db) {
-    this.db = db;
+  public CurrentUser(AuthRepository repository) {
+    this.repository = repository;
   }
 
   public long require(String... roles) {
@@ -22,10 +22,7 @@ public class CurrentUser {
       .getAuthentication()
       .getPrincipal();
     long id = Long.parseLong(jwt.getSubject());
-    var u = db.queryForMap(
-      "select kind,active,revision from users where id=?",
-      id
-    );
+    var u = repository.session(id);
     check(
       Boolean.TRUE.equals(u.get("active")) &&
         jwt.getClaim("rev").toString().equals(u.get("revision").toString()),
