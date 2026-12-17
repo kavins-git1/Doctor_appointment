@@ -1,0 +1,13 @@
+node_modules/
+dist/
+target/
+.env
+.cache/
+.local/
+*.log
+.idea/
+*.zip
+release/
+backups/
+.env.*
+!.env.example
