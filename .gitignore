@@ -11,3 +11,4 @@ release/
 backups/
 .env.*
 !.env.example
+/backend/config/application.properties

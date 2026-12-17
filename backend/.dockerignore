@@ -2,3 +2,5 @@ target
 .env*
 *.log
 .git
+
+config/application.properties

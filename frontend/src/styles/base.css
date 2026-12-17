@@ -1,0 +1,90 @@
+:root {
+  font-family: Outfit, sans-serif;
+  color: #273044;
+  --blue: #5f6fff;
+  --ink: #1f2937;
+  --border: #d9ddeb;
+}
+.wrap {
+  width: min(88%, 1280px);
+  margin: auto;
+}
+header,
+nav,
+.row,
+.days,
+.types,
+footer,
+.hero {
+  display: flex;
+  align-items: center;
+}
+header {
+  height: 86px;
+  border-bottom: 1px solid #cbd0de;
+  justify-content: space-between;
+  margin-bottom: 26px;
+  position: relative;
+}
+.logo {
+  width: 175px;
+}
+nav {
+  gap: 30px;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+nav a {
+  position: relative;
+}
+.current:after {
+  content: "";
+  position: absolute;
+  background: var(--blue);
+  height: 2px;
+  bottom: -7px;
+  left: 18%;
+  right: 18%;
+}
+a:hover,
+.plain:hover {
+  color: var(--blue);
+}
+button,
+.pill {
+  border-radius: 40px;
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+button:hover,
+.pill:hover {
+  background: #4453dd;
+  color: white;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.plain,
+.plain:hover {
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+.hamb {
+  display: none;
+}
+main {
+  min-height: 60vh;
+}
+fieldset,
+section,
+.split > * {
+  min-width: 0;
+}

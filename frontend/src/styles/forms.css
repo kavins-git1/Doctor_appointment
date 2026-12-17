@@ -1,0 +1,57 @@
+form {
+  display: grid;
+  gap: 16px;
+  max-width: 625px;
+}
+.auth {
+  max-width: 430px;
+  margin: 65px auto;
+  padding: 32px;
+  box-shadow: 0 10px 50px #2837740c;
+}
+.wide {
+  max-width: 650px;
+}
+.auth a:not(.pill) {
+  color: #4858da;
+}
+label {
+  display: block;
+  color: #50596e;
+}
+label:first-letter {
+  text-transform: uppercase;
+}
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  border: 1px solid #c5cad8;
+  border-radius: 7px;
+  padding: 10px;
+  background: white;
+}
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--blue);
+}
+input::file-selector-button {
+  color: var(--blue);
+  cursor: pointer;
+  margin-right: 6px;
+}
+.toast {
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #172048;
+  color: white;
+  padding: 15px 24px;
+  border-radius: 12px;
+  z-index: 10;
+  box-shadow: 0 6px 30px #14214a33;
+}

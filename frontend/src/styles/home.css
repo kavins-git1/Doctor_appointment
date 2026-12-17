@@ -1,0 +1,87 @@
+.hero {
+  background: var(--blue);
+  border-radius: 14px;
+  color: white;
+  min-height: clamp(380px, 36vw, 510px);
+  position: relative;
+  padding: 5% 0 5% 6%;
+}
+.hero > img {
+  width: 49%;
+  position: absolute;
+  bottom: 0;
+  right: 4%;
+  max-height: 99%;
+  object-fit: contain;
+  object-position: bottom;
+}
+.hero > div {
+  position: relative;
+  z-index: 1;
+  max-width: 53%;
+}
+h1,
+h2,
+h3,
+b {
+  font-weight: 500;
+  line-height: 1.22;
+}
+h1,
+.bottom h2 {
+  font-size: clamp(32px, 3.55vw, 53px);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+h2 {
+  font-size: clamp(25px, 2.4vw, 34px);
+  margin-bottom: 14px;
+}
+h3 {
+  font-size: 20px;
+}
+.white {
+  background: white;
+  color: #485269;
+  padding: 14px 30px;
+}
+.soft,
+.active {
+  background: #edf0ff;
+  color: #4757d3;
+}
+.bottom {
+  margin-top: 90px;
+  min-height: 265px;
+}
+.bottom img {
+  max-height: 120%;
+  width: 38%;
+}
+.center {
+  text-align: center;
+  margin: 72px auto;
+}
+p {
+  color: #5b6476;
+  margin: 10px 0 18px;
+  line-height: 1.6;
+}
+.types {
+  justify-content: center;
+  gap: 22px;
+  margin-top: 36px;
+  font-size: 13px;
+}
+.types img {
+  width: 94px;
+  margin: 0 auto 12px;
+}
+.types a,
+.card {
+  transition: 0.25s;
+}
+.types a:hover,
+.card:hover {
+  transform: translateY(-6px);
+}

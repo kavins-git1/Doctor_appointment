@@ -1,0 +1,60 @@
+footer {
+  align-items: flex-start;
+  gap: 12%;
+  margin-top: 92px;
+  border-top: 1px solid var(--border);
+  padding: 42px 0;
+  color: #5b6476;
+}
+footer > div:first-child {
+  max-width: 370px;
+}
+footer a,
+footer b {
+  display: block;
+  margin-bottom: 10px;
+}
+footer b {
+  color: var(--ink);
+  font-size: 18px;
+}
+.split,
+.detail {
+  display: grid;
+  grid-template-columns: 205px 1fr;
+  gap: 28px;
+  margin-top: 24px;
+}
+aside a {
+  display: block;
+  padding: 11px 16px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  margin-bottom: 10px;
+}
+aside a:hover {
+  background: #f4f6ff;
+}
+.split .cards {
+  margin-top: 0;
+  align-self: start;
+}
+.detail {
+  grid-template-columns: 27% 1fr;
+}
+.detail > img {
+  width: 100%;
+  background: var(--blue);
+  border-radius: 14px;
+  object-fit: contain;
+  align-self: start;
+}
+.info {
+  grid-template-columns: 40% 1fr;
+  align-items: center;
+}
+.info a {
+  display: block;
+  width: fit-content;
+  margin-top: 24px;
+}

@@ -1,0 +1,46 @@
+article,
+.box {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  overflow-wrap: anywhere;
+}
+article + article,
+select + article {
+  margin-top: 14px;
+}
+.times {
+  margin: 28px 0 58px 29%;
+}
+.days,
+.row {
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.days {
+  overflow-x: auto;
+  flex-wrap: nowrap;
+}
+.days button {
+  padding: 14px 20px;
+}
+.outline {
+  border: 1px solid var(--border);
+  background: white;
+  color: #566076;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(158px, 1fr));
+  gap: 14px;
+  margin-bottom: 30px;
+}
+.stats article {
+  background: #f6f8ff;
+  margin: 0;
+}
+.stats h2 {
+  margin: 8px 0;
+  color: #4757d3;
+}
