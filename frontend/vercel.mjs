@@ -1,4 +1,4 @@
-const API_ORIGIN = "https://your-backend.up.railway.app"; // replace with your actual Railway HTTPS URL
+const API_ORIGIN = "https://doctor-appointment-b7ts.onrender.com";// replace with your actual Railway HTTPS URL
 
 export const config = {
   framework: "vite",
