@@ -1,13 +1,19 @@
-const API_ORIGIN = "https://doctor-appointment-b7ts.onrender.com";// replace with your actual Railway HTTPS URL
+
 
 export const config = {
   framework: "vite",
   buildCommand: "npm run build",
   outputDirectory: "dist",
-  rewrites: [
-    { source: "/api/:path*", destination: `${API_ORIGIN}/api/:path*` },
-    { source: "/(.*)", destination: "/index.html" } // keep if using React Router
-  ],
+ rewrites: [
+  {
+    source: "/api/:path*",
+    destination: "https://doctor-appointment-b7ts.onrender.com/api/:path*"
+  },
+  {
+    source: "/(.*)",
+    destination: "/index.html"
+  }
+],
   headers: [
     {
       source: "/(.*)",
